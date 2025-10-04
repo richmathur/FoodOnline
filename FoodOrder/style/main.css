@@ -1,0 +1,56 @@
+
+         .btn-grad {background-image: linear-gradient(to right, #FF512F 0%, #DD2476  51%, #FF512F  100%)}
+         .btn-grad {
+            margin: 10px;
+            padding: 8px 10px;
+            text-align: center;
+            text-transform: uppercase;
+            font-weight: bold;
+            transition: 0.5s;
+            background-size: 200% auto;
+            color: white;            
+            box-shadow: 0 0 20px #eee;
+            border-radius: 10px;
+            display: block;
+         }
+          .btn-grad:hover {
+            background-position: right center; /* change the direction of the change here */
+            color: black;
+            text-decoration: none;
+          }
+      .card img { width: 100%;
+        height: 100%;
+           align-self: center;/* This makes the image fill the container while preserving aspect ratio */
+ }
+ #error{
+    color: red;
+    font-weight: bold;
+    }
+ /* <!--slider--> */
+ .slider-container {
+  width: 100%;
+  overflow: hidden; /* Hides off-screen slides */
+}
+.slider {
+  display: flex; /* Arranges list items horizontally */
+  transition: transform 0.5s ease-in-out; /* Animates the sliding effect */
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+.slide {
+  flex-shrink: 0; /* Prevents slides from shrinking */
+  width: 100%;
+  text-align: center;
+}
+
+.slidecard{
+   width: 150px;
+   height: 150px;
+
+}
+/* end slider */
+
+    .card-body{
+     padding-top: 0px; 
+    vertical-align: top;  }
